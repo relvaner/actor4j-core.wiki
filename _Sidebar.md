@@ -1,1 +1,1 @@
-[Home](https://github.com/relvaner/actor4j/wiki/)
+[Actor4j an actor implementation](https://github.com/relvaner/actor4j/wiki/)
