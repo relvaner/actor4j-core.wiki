@@ -92,6 +92,6 @@ public class MyActor extends Actor {
 }
 ```
 ## Life cycle of actors, monitoring ##
-<img src="https://github.com/relvaner/actor4j/doc/images/lifecycle1_v2.png" alt="Representation of the life cycle of an actor" width="864" height="642"/>
+<img src="https://raw.githubusercontent.com/relvaner/actor4j/master/doc/images/lifecycle1_v2.png" alt="Representation of the life cycle of an actor" width="864" height="642"/>
 
 Fig. 1: Representation of the life cycle of an actor (adapted for `actor4j` according to [[4](#4)])
